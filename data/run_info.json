@@ -1,0 +1,13 @@
+{
+  "run_date": "2026-12-25",
+  "sample": false,
+  "trials": 10314,
+  "issues": 631,
+  "issues_by_check": {
+    "Outdated status": 351,
+    "Missing completion date": 217,
+    "Missing start date": 39,
+    "Possible duplicate": 24
+  },
+  "summaries": 40
+}
