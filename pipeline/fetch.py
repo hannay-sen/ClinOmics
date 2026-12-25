@@ -67,10 +67,8 @@ def fetch_condition(condition, search_text):
         if not token:
             break
         params["pageToken"] = token
-        time.sleep(1)  # be polite to a free public API
+        time.sleep(1)  
 
-    # Stop instead of saving half a dataset. A few rows of drift is normal
-    # because trials can be added while we are paging.
     if total == 0 or abs(len(rows) - total) > max(5, total * 0.01):
         raise RuntimeError(f"{condition}: API reported {total} trials but sent {len(rows)}")
     print(f"{condition}: {len(rows)} trials")
